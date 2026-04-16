@@ -1,0 +1,25 @@
+
+version: "3.9"
+
+services:
+  nnmt-llm:
+    container_name: nnmt-llm
+    build:
+      context: ..
+      dockerfile: build/Dockerfile
+    ports:
+      - "32026:32026"
+    # env_file:
+    #   - /.env
+    # environment:
+    #   - OPENAI_API_KEY=${OPENAI_API_KEY}
+    #   - OPENROUTER_API_KEY=${OPENROUTER_API_KEY}
+    volumes:
+      - ../source:/app/source
+      - ../storage:/app/storage
+      - ../storage/faiss_index_ver_2:/app/storage/faiss_index_ver_2
+      - ../storage/faiss_pdf:/app/storage/faiss_pdf
+      # - ../.env:/app/.env
+    restart: unless-stopped
+
+# sudo docker-compose -f deploy/docker-compose.yml up --build

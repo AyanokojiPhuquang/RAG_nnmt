@@ -1,0 +1,95 @@
+# Local environment files
+.env
+*.env
+!.env.example
+
+# VCS
+.git
+.github
+
+# Python caches
+__pycache__/
+**/__pycache__/
+=======
+# ===== Python =====
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Large/local data not needed in image
+
+
+# OS/editor junk
+.DS_Store
+*.swp
+*.swo
+
+
+.git
+__pycache__/
+*.py[cod]
+*.log
+.cache/
+venv/
+.env
+.env.*
+node_modules/
+dist/
+build/
+**/.DS_Store
+# dữ liệu nặng/tạm
+storage/embedding_model/
+.git
+__pycache__/
+*.py[cod]
+*.log
+.cache/
+venv/
+.env
+.env.*
+node_modules/
+dist/
+build/
+**/.DS_Store
+# dữ liệu nặng/tạm - RẤT QUAN TRỌNG
+hf_cache/
+models/
+outputs/
+logs/
+ocr/
+
+source/storage/embedding_model/
+=======
+# ===== Virtual env =====
+venv/
+.envrc
+
+# ===== Git =====
+.git/
+.gitignore
+
+# ===== Docker =====
+Dockerfile
+docker-compose.yml
+
+# ===== OS =====
+.DS_Store
+Thumbs.db
+
+# ===== Node =====
+node_modules/
+
+# ===== Data / Model (RẤT QUAN TRỌNG) =====
+
+models/
+checkpoints/
+faiss_index/
+*.bin
+*.pt
+*.safetensors
+
+# ===== Secrets =====
+.env
+*.key
+*.pem

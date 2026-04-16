@@ -1,0 +1,29 @@
+# Environment files
+.env
+*.env
+source/.env
+!.env.example
+
+# Python
+__pycache__/
+**/__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.venv/
+env/
+
+# Data and cache
+storage/embedding_model/
+data/
+
+# OS/editor
+.DS_Store
+*.swp
+*.swo
+
+# Other
+ocr
+*.gradio
+.locks
+.gradio/
